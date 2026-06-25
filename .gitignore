@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Editor swap / backup
+.*.swp
+.*.swo
+*~
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# Working / scratch
+tmp/
+
+# Build output (拡張機能の配布用 zip など)
+*.zip
+dist/
+build/
+
+# Logs
+*.log

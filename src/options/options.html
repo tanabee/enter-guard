@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Enter Guard 設定</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Enter Guard</h1>
+        <p class="lead">登録したサイトでだけ、Enter キーの挙動を上書きします。</p>
+      </header>
+
+      <section class="add">
+        <h2>サイトを追加</h2>
+        <form id="add-form">
+          <input
+            type="text"
+            id="host-input"
+            placeholder="例: calendar.google.com"
+            autocomplete="off"
+            spellcheck="false"
+            required
+          />
+          <button type="submit" class="primary">追加</button>
+        </form>
+        <p id="error" class="error" hidden></p>
+      </section>
+
+      <section class="list">
+        <h2>登録済みサイト</h2>
+        <p id="empty" class="empty" hidden>まだ登録されていません。</p>
+        <table id="sites-table" hidden>
+          <thead>
+            <tr>
+              <th>ホスト名</th>
+              <th>有効</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="sites-body"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
